@@ -1,0 +1,57 @@
+[
+  {
+    "tasks_count": 4,
+    "sequential_ms": 126.83,
+    "parallel_ms": 35.12,
+    "measured_speedup_x": 3.61,
+    "outputs_count": 8,
+    "kind": "sequential_vs_parallel",
+    "workload": "synthetic_io",
+    "baseline_ms": 126.83,
+    "comparison_ms": 35.12
+  },
+  {
+    "sequential_ms": 121.8,
+    "parallel_ms": 965.34,
+    "tasks_count": 4,
+    "outputs_count": 8,
+    "measured_speedup_x": 0.13,
+    "kind": "cached_vs_uncached",
+    "workload": "synthetic_io",
+    "baseline_ms": 121.8,
+    "comparison_ms": 965.34
+  },
+  {
+    "sequential_ms": 121.68,
+    "parallel_ms": 35.01,
+    "tasks_count": 4,
+    "outputs_count": 8,
+    "measured_speedup_x": 3.48,
+    "kind": "single_vs_multi_agent",
+    "workload": "synthetic_io",
+    "baseline_ms": 121.68,
+    "comparison_ms": 35.01
+  },
+  {
+    "sequential_ms": 121.81,
+    "parallel_ms": 164.13,
+    "tasks_count": 4,
+    "outputs_count": 8,
+    "measured_speedup_x": 0.74,
+    "kind": "normal_vs_recovery",
+    "workload": "synthetic_io",
+    "baseline_ms": 121.81,
+    "comparison_ms": 164.13
+  },
+  {
+    "tasks_count": 4,
+    "sequential_ms": 123.32,
+    "parallel_ms": 38.04,
+    "measured_speedup_x": 3.24,
+    "outputs_count": 8,
+    "kind": "concurrent_requests",
+    "workload": "synthetic_io",
+    "baseline_ms": 123.32,
+    "comparison_ms": 38.04
+  }
+]

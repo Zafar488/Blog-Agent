@@ -1,0 +1,116 @@
+[
+  {
+    "category": "Cat1_Sequential_vs_Parallel",
+    "sequential": {
+      "n": 5,
+      "mean_ms": 204.16,
+      "median_ms": 203.53,
+      "min_ms": 202.53,
+      "max_ms": 207.0,
+      "std_ms": 1.79,
+      "p95_ms": 207.0
+    },
+    "parallel": {
+      "n": 5,
+      "mean_ms": 53.72,
+      "median_ms": 52.08,
+      "min_ms": 51.07,
+      "max_ms": 58.12,
+      "std_ms": 2.93,
+      "p95_ms": 58.12
+    },
+    "speedup_x": 3.8
+  },
+  {
+    "category": "Cat2_Cold_vs_Warm_Redis_Cache",
+    "redis_configured": true,
+    "cache_hits": 5,
+    "cold": {
+      "n": 5,
+      "mean_ms": 951.74,
+      "median_ms": 556.9,
+      "min_ms": 552.23,
+      "max_ms": 2527.41,
+      "std_ms": 880.85,
+      "p95_ms": 2527.41
+    },
+    "warm": {
+      "n": 5,
+      "mean_ms": 365.55,
+      "median_ms": 256.32,
+      "min_ms": 254.9,
+      "max_ms": 803.09,
+      "std_ms": 244.6,
+      "p95_ms": 803.09
+    }
+  },
+  {
+    "category": "Cat3_Single_vs_MultiAgent",
+    "single_agent": {
+      "n": 3,
+      "mean_ms": 20.69,
+      "median_ms": 20.73,
+      "min_ms": 20.35,
+      "max_ms": 20.98,
+      "std_ms": 0.32,
+      "p95_ms": 20.98
+    },
+    "multi_agent_quick": {
+      "n": 3,
+      "mean_ms": 153.56,
+      "median_ms": 130.12,
+      "min_ms": 117.19,
+      "max_ms": 213.39,
+      "std_ms": 52.21,
+      "p95_ms": 213.39
+    }
+  },
+  {
+    "category": "Cat4_Normal_vs_Failure_Recovery",
+    "normal": {
+      "n": 3,
+      "mean_ms": 30.65,
+      "median_ms": 30.75,
+      "min_ms": 30.32,
+      "max_ms": 30.89,
+      "std_ms": 0.3,
+      "p95_ms": 30.89
+    },
+    "recovered_2_retries": {
+      "n": 3,
+      "mean_ms": 61.6,
+      "median_ms": 61.59,
+      "min_ms": 61.57,
+      "max_ms": 61.65,
+      "std_ms": 0.04,
+      "p95_ms": 61.65
+    },
+    "last_retry_count": 2
+  },
+  {
+    "category": "Cat5_RateLimiter_Budget_Reservation",
+    "acquire_stats": {
+      "n": 3,
+      "mean_ms": 0.05,
+      "median_ms": 0.03,
+      "min_ms": 0.03,
+      "max_ms": 0.08,
+      "std_ms": 0.03,
+      "p95_ms": 0.08
+    }
+  },
+  {
+    "category": "Cat6_Concurrent_Requests_4x",
+    "wall_ms": 541.07,
+    "throughput_req_per_s": 7.39,
+    "per_request": {
+      "n": 4,
+      "mean_ms": 439.35,
+      "median_ms": 473.05,
+      "min_ms": 308.43,
+      "max_ms": 502.88,
+      "std_ms": 89.78,
+      "p95_ms": 502.88
+    }
+  }
+]

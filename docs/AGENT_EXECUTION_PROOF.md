@@ -1,0 +1,34 @@
+# Advanced execution
+
+PARTIALLY VERIFIED. Job d0043509-3aea-4514-9dd6-4de22ea48882. Article 74834eb7-f1c8-469b-b494-1996d9e52c7b. First attempt ended after fact checking when editing hit the provider limit. Retry completed with warnings. The first ten rows belong to attempt one.
+
+Groq returned 14 HTTP 200 and seven HTTP 429 responses across the two server logs. Tavily returned one HTTP 200. Gemini returned HTTP 429. Mermaid fallback was used. The editor counted 1193 words, the final Markdown including visual markup counted 1237. Three sources, five claims with insufficient evidence and one partially supported claim. Coverage 17%. Quality 67/100. Review required.
+
+|Stage|Started|Completed|Source|Tokens|Retries|
+|---|---|---|---|---:|---:|
+|1. Supervisor|2026-12-21T10:24:35.508360+00:00|2026-12-21T10:24:40.251571+00:00|LIVE_LLM|378|0|
+|2. Research|2026-12-21T10:24:40.496073+00:00|2026-12-21T10:24:43.540248+00:00|EXTERNAL_TOOL|0|0|
+|3. Content Planner|2026-12-21T10:24:43.779823+00:00|2026-12-21T10:24:47.263329+00:00|LIVE_LLM|1247|0|
+|4. SEO Analyzer|2026-12-21T10:24:48.472189+00:00|2026-12-21T10:24:51.026426+00:00|LIVE_LLM|654|0|
+|5. Writer (Sec 4)|2026-12-21T10:24:51.276595+00:00|2026-12-21T10:24:54.870631+00:00|LIVE_LLM|1056|0|
+|5. Writer (Sec 1)|2026-12-21T10:24:51.272361+00:00|2026-12-21T10:24:55.009930+00:00|LIVE_LLM|1509|0|
+|5. Writer (Sec 3)|2026-12-21T10:24:51.274801+00:00|2026-12-21T10:24:56.248821+00:00|LIVE_LLM|1440|0|
+|5. Writer (Sec 2)|2026-12-21T10:24:51.274801+00:00|2026-12-21T10:24:57.117320+00:00|LIVE_LLM|1076|0|
+|5. Writer (Sec 5)|2026-12-21T10:24:51.276595+00:00|2026-12-21T10:24:57.155013+00:00|LIVE_LLM|1095|0|
+|6. Fact Checker|2026-12-21T10:24:57.407086+00:00|2026-12-21T10:25:12.074559+00:00|LIVE_LLM|4360|1|
+|1. Supervisor|2026-12-21T10:28:31.582551+00:00|2026-12-21T10:28:36.373174+00:00|LIVE_LLM|378|0|
+|2. Research|2026-12-21T10:28:36.640317+00:00|2026-12-21T10:28:36.904695+00:00|CACHE_HIT|0|0|
+|3. Content Planner|2026-12-21T10:28:37.177431+00:00|2026-12-21T10:28:37.449552+00:00|CACHE_HIT|0|0|
+|4. SEO Analyzer|2026-12-21T10:28:37.707924+00:00|2026-12-21T10:28:37.946264+00:00|CACHE_HIT|0|0|
+|5. Writer (Sec 4)|2026-12-21T10:28:38.276067+00:00|2026-12-21T10:28:39.345131+00:00|CACHE_HIT|0|0|
+|5. Writer (Sec 5)|2026-12-21T10:28:38.278463+00:00|2026-12-21T10:28:39.412378+00:00|CACHE_HIT|0|0|
+|5. Writer (Sec 2)|2026-12-21T10:28:38.270183+00:00|2026-12-21T10:28:39.424783+00:00|CACHE_HIT|0|0|
+|5. Writer (Sec 3)|2026-12-21T10:28:38.273182+00:00|2026-12-21T10:28:40.177735+00:00|CACHE_HIT|0|0|
+|5. Writer (Sec 1)|2026-12-21T10:28:38.267606+00:00|2026-12-21T10:28:40.802431+00:00|LIVE_LLM|1103|0|
+|6. Fact Checker|2026-12-21T10:28:41.144111+00:00|2026-12-21T10:28:47.002584+00:00|LIVE_LLM|5167|0|
+|7. Professional Editor|2026-12-21T10:28:47.379138+00:00|2026-12-21T10:29:25.394577+00:00|LIVE_LLM|10323|1|
+|8. Image Generator|2026-12-21T10:29:25.672374+00:00|2026-12-21T10:29:28.958850+00:00|LOCAL_COMPUTATION|0|0|
+|9. Quality Evaluator|2026-12-21T10:29:29.232948+00:00|2026-12-21T10:29:29.240824+00:00|LOCAL_COMPUTATION|0|0|
+|10. Export & Storage|2026-12-21T10:29:29.240824+00:00|2026-12-21T10:29:29.407119+00:00|LOCAL_COMPUTATION|0|0|
+
+The original failed worker stored zero. Its events record 12,815 tokens. The retry recorded 16,971. The isolated job counter was reconciled manually from persisted events to 29,786. Historical production data was not altered.

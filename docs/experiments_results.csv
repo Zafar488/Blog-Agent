@@ -1,0 +1,11 @@
+category,series,n,mean_ms,median_ms,min_ms,max_ms,std_ms,p95_ms
+Cat1_Sequential_vs_Parallel,sequential,5,204.16,203.53,202.53,207.0,1.79,207.0
+Cat1_Sequential_vs_Parallel,parallel,5,53.72,52.08,51.07,58.12,2.93,58.12
+Cat2_Cold_vs_Warm_Redis_Cache,cold,5,951.74,556.9,552.23,2527.41,880.85,2527.41
+Cat2_Cold_vs_Warm_Redis_Cache,warm,5,365.55,256.32,254.9,803.09,244.6,803.09
+Cat3_Single_vs_MultiAgent,single_agent,3,20.69,20.73,20.35,20.98,0.32,20.98
+Cat3_Single_vs_MultiAgent,multi_agent_quick,3,153.56,130.12,117.19,213.39,52.21,213.39
+Cat4_Normal_vs_Failure_Recovery,normal,3,30.65,30.75,30.32,30.89,0.3,30.89
+Cat4_Normal_vs_Failure_Recovery,recovered_2_retries,3,61.6,61.59,61.57,61.65,0.04,61.65
+Cat5_RateLimiter_Budget_Reservation,acquire_stats,3,0.05,0.03,0.03,0.08,0.03,0.08
+Cat6_Concurrent_Requests_4x,per_request,4,439.35,473.05,308.43,502.88,89.78,502.88
